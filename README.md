@@ -85,7 +85,3 @@ Order input details:
 - Limit orders remain in the book until fully filled or cancelled.
 - Market orders are matched immediately and any leftover quantity is cancelled.
 - Trade price is set to the resting sell order's price when a match occurs.
-
-## License
-
-This project is provided as-is for learning and experimentation.
